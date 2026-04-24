@@ -10,6 +10,7 @@ import java.util.List;
 @RequestMapping("/eventos")
 public class EventoController {
 
+    //codigo revisado, hola mundo
     private final EventoService eventoService;
 
     public EventoController(EventoService eventoService) {
